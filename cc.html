@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salt'n Pepper Footer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+.footer {
+  background-color: #111;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: auto;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h3 {
+  font-size: 1.1rem;
+  border-bottom: 2px solid red;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+  color: red;
+}
+
+.logo {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.policy-links a {
+  color: #aaa;
+  margin-right: 15px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.policy-links a:hover {
+  text-decoration: underline;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  font-size: 18px;
+  color: white;
+  background-color: red;
+  padding: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  text-align: center;
+}
+
+.social-icons a:hover {
+  background-color: #cc0000;
+}
+
+.app-badges img {
+  width: 130px;
+  margin: 10px 0;
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Logo and Description -->
+      <div class="footer-section">
+        <img src="https://i.imgur.com/bHhcfRV.png" alt="Salt'n Pepper Logo" class="logo">
+        <p>
+          The Salt’n Pepper Restaurants are an example of gracious dining, outstanding service, extraordinary classic and contemporary cuisine. The restaurants have become the ultimate dinning destinations in Lahore. From family occasions to business dinner and moments of the heart, this place is where unforgettable memories are made.
+        </p>
+        <div class="policy-links">
+          <a href="#">Terms & conditions</a>
+          <a href="#">Privacy policy</a>
+        </div>
+      </div>
+
+      <!-- Site Links -->
+      <div class="footer-section">
+        <h3>Site Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Publications</a></li>
+          <li><a href="#">Get a Franchise</a></li>
+          <li><a href="#">Feedback</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p><strong>Head office Address</strong></p>
+        <p>Foodconsults (Pvt) Ltd<br>23–Usman Block, New GardenTown, Lahore, Pakistan</p>
+        <p><strong>Head office number</strong></p>
+        <p>+92 42 358 509 31<br>+92 42 358 509 30</p>
+        <p><strong>Email Address</strong></p>
+        <p><a href="mailto:snpfood@brain.net.pk">snpfood@brain.net.pk</a></p>
+        <p><strong>Free delivery number</strong></p>
+        <p>+92 42 111 100 678<br>+92 03 111 444 610</p>
+      </div>
+
+      <!-- Social Media and Apps -->
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="app-badges">
+          <img src="https://i.imgur.com/L9n7oJ5.png" alt="App Store">
+          <img src="https://i.imgur.com/KyHMlJ0.png" alt="Google Play">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
